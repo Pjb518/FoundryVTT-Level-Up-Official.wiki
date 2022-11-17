@@ -1,4 +1,4 @@
-Thank you for wanting to contribute to this project. The easiest way to start contributing would be to open up a pull request with the proposed additions/changes. We do have a few rules that we like to follow_(listed below)_ and would like potential contributors to follow as well.
+Thank you for wanting to contribute to this project. The easiest way to start contributing would be to open up a pull request with the proposed additions/changes. We do have a few rules that we like to follow _(listed below)_ and would like potential contributors to follow as well.
 
 ## Table of Contents
 - [Getting Started](#getting-started)
