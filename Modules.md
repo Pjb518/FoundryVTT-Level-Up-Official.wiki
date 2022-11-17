@@ -5,8 +5,7 @@ If you've developed a module for the Level Up system and would like it listed he
 ## Free Modules
 
 ### Content Modules
-- [The Green Witch](https://bit.ly/3RNWBSE)
-- [The Khalkos Conspiracy](https://bit.ly/3T5BhJP)
+- [Ecology of Gravitas: Halloween Edition](https://foundryvtt.com/packages/a5e-ecology-of-gravitas-halloween)
 
 ### Utility Modules
 - [A5E DragRuler Integration](https://github.com/NekroDarkmoon/a5edragruler) - A Level Up integration for the Drag Ruler module, adding support for movement rules specific to Level Up.
