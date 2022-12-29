@@ -4,7 +4,7 @@
 ## Folder Structure 
 
 ### Packs and Public Folders
-
+```
 packs/
 ├─ packType/
 │  ├─ documents.json
@@ -15,10 +15,11 @@ public/
 ├─ packs/
 │  ├─ .gitkeep
 ├─ templates/
-
+```
 
 ### Src Folder
 
+```
 apps/
 documents/
 ├─ documents.js
@@ -32,9 +33,11 @@ scss/
 ├─ main.scss
 index.html
 index.js
+```
 
 ### Apps Folder
 
+```
 apps/
 ├─ components/
 │  ├─ pages/
@@ -56,3 +59,4 @@ apps/
 │  ├─ *.js
 ├─ ActorSheet.js
 ├─ ItemSheet.js
+```
