@@ -1,14 +1,12 @@
-# Getting Started with 0.9.0
-
 `0.9.0` is a major update to the system which has been rewritten from the ground up. Along the way, we've added a bunch of new features, and some things are now a little different to how they were before. This page should help to familiarise you with the new system version.
 
-## Character Sheets
+# Character Sheets
 
 Let's begin with the shiny new `0.9.0` character sheets. You can see an example of one of those below.
 
 <img width="756" alt="image" src="https://user-images.githubusercontent.com/33249712/225210108-0f3a11bf-9856-4a88-9d9c-28304f70134e.png">
 
-### The Sheet Lock
+## The Sheet Lock
 
 The sheet above is in its "locked" mode, which prevents accidental editing. The padlock in the top right indicates the current sheet mode: red for locked, green for unlocked. You can toggle the sheet's lock state by clicking this icon.
 
@@ -22,13 +20,13 @@ Clicking any of the cog icons on the sheet will open a configuration window whic
 
 <img width="635" alt="image" src="https://user-images.githubusercontent.com/33249712/225211437-06513415-1452-4da3-94f6-ccc45550665e.png">
 
-### Senses and Movement
+## Senses and Movement
 
 There have been some changes to the special senses and movement configuration since `0.8.x`. Specifically, you can now select units for any distances. _Unlimited_ is also an option for sense data to provide support for elven paragon features.
 
 <img width="446" alt="image" src="https://user-images.githubusercontent.com/33249712/225211631-c140c510-b4b6-4f76-a621-a64bb0151fc2.png">
 
-### The Favourites Section
+## The Favourites Section
 
 The favourites section was added in `0.8`, but it's worth going over for those of you that are new to the system. The favourites section provides quick access to commonly used features on any kind of actor and can be found on the Core sheet tab.
 
@@ -38,7 +36,7 @@ You can mark a feature as a favourite by clicking the little star next to an `It
 
 <img width="589" alt="image" src="https://user-images.githubusercontent.com/33249712/225212558-1836fabe-c985-4777-bb6e-c6e31d0b06c2.png">
 
-### Resources
+## Resources
 
 Resources are also not a new feature, but they're now an optional feature. The resources section allows you to set up arbitrary resource counters to help track your actor's resources.
 
@@ -48,7 +46,7 @@ By default, this is turned off for NPC sheets to provide more room for the favou
 
 <img width="545" alt="image" src="https://user-images.githubusercontent.com/33249712/225213100-1d590534-fb35-4613-8d7d-2486e79102e7.png">
 
-### Skills
+## Skills
 
 The skills tab contains all of your actor's skills and provides a summary of any skill specialties or expertise dice. You can configure these details when the sheet is in edit mode.
 
@@ -68,11 +66,11 @@ You can also now configure an actor to use the Jack of All Trades feature by goi
 
 To roll a skill check, just click the circle containing the number.
 
-### Inventory
+## Inventory
 
 The inventory tab is where all physical items live on your sheet, whether it's swords, spell books, or the key to unlocking a demon's prison.
 
-#### Adding Items to your Inventory
+### Adding Items to your Inventory
 
 The recommended way to add items to your inventory is to simply drag them from the system compendia. The Level Up system includes a huge number of pre-configured content for you to use. You can find all of that in the compendium tab on the far right of the Foundry interface.
 
@@ -82,7 +80,7 @@ Sometimes, though, you want to make something a little special, or you want to c
 
 <img width="545" alt="image" src="https://user-images.githubusercontent.com/33249712/225217501-4cd55a3a-62de-47f2-99b1-36e47a9b1f97.png">
 
-#### Keeping your Inventory Organised
+### Keeping your Inventory Organised
 
 Items on the various tabs are now organised into subsections to make organisation easier.
 
@@ -92,7 +90,7 @@ The Level Up system also offers a suite of filters and a search bar for situatio
 
 <img width="544" alt="image" src="https://user-images.githubusercontent.com/33249712/225218101-252c4384-e82b-4a1c-acf9-d0094b326421.png">
 
-#### Encumbrance and Other Inventory Tracking Features
+### Encumbrance and Other Inventory Tracking Features
 
 At the bottom of the inventory section, you can mark how many object you're attuned to, your current supply of... supply, a summary of your hard earned cash, and also information on the total weight being carried by the character.
 
@@ -108,7 +106,7 @@ Secondly, you can double your carrying capacity. This is for characters with fea
 
 Finally, you can choose whether or not to include the weight of all your sweet, sweet gold in any weight calculations.
 
-### Other Settings
+## Other Settings
 
 A few other sheet settings are provided in `0.9.0` to customise your experience. The first is Halfling Luck automation. If you have the Halfling Luck feature, and you plan to use it to its fullest effect, turning this feature on will automatically reroll 1s for you in all situations the feature allows.
 
@@ -120,19 +118,21 @@ By default, all sheets tabs are visible.
 
 <img width="524" alt="image" src="https://user-images.githubusercontent.com/33249712/225218702-33801282-cc5f-4006-814d-f224f64697fa.png">
 
-## Item Sheets
+# Item Sheets
 
 This section will cover the new item sheets. There are quite a few different item types in the `a5e` system, and some of these are new, like the `Background`, `Culture`, and `Destiny` types. Item types for heritages and classes are coming soon!
 
-### Objects
+## Objects
 
 Objects are physical objects that go into an actor's inventory. Cold weather gear, for example:
 
 <img width="555" alt="image" src="https://user-images.githubusercontent.com/33249712/225220622-ea10ee26-b627-4c4b-a312-cd31f7a99f65.png">
 
-#### Broken and Unidentified
+Objects have a few special pieces of configuration, because they can be broken, and their true nature can be hidden from players
 
-Objects have a few special pieces of configuration, because they can be broken, and their true nature can be hidden from players. Objects can be marked as broken by clicking the little broken heart icon (we wanted a broken glass icon, but premium icons are expensive).
+### Broken and Unidentified Objects
+
+Objects can be marked as broken by clicking the little broken heart icon (we wanted a broken glass icon, but premium icons are expensive).
 
 <img width="376" alt="image" src="https://user-images.githubusercontent.com/33249712/225220871-fffdc805-ca52-47d0-bc27-ed541ad5549d.png">
 
@@ -142,8 +142,18 @@ Objects can also be marked as unidentified by clicking the question mark icon.
 
 If an item is unidentified, players won't be able to see the item's configuration, and they also won't be able to see the description field for the item. Instead, they'll be presented with the contents of the "unidentified description" tab. Unfortunately, you'll still have to manually change the item's name for the time being. We're working on providing a way to provide a fake name for the item as well.
 
-#### GM Notes
+## Properties
 
-In addition to providing a special description for unidentified items, there's also a tab for writing secret GM notes, which are completely inaccessible to players. This is a great place to write information on curses or to write in any lore you want to keep handy but away from your players.
+The properties tab contains the majority of the configuration for an object or other Item type. For objects, it contains things like the object's type, its weight, cost, whether it requires attunement, and so on. This is also the place to note any special material properties the object has.
+
+<img width="588" alt="image" src="https://user-images.githubusercontent.com/33249712/225223089-3a9fce04-ad8c-4fea-90f2-da7799bb19c8.png"> 
+
+For features, it's where you configure the feature type:
+
+<img width="555" alt="image" src="https://user-images.githubusercontent.com/33249712/225224170-4cc44dd4-aa3d-44ed-a9f9-b00bacfe7cd7.png">
+
+## GM Notes
+
+In addition to providing a special description for unidentified objects, there's also a tab for writing secret GM notes, which are completely inaccessible to players. This is a great place to write information on curses or to write in any lore you want to keep handy but away from your players.
 
 This tab is provided for all items, but it's probably most useful for objects.
