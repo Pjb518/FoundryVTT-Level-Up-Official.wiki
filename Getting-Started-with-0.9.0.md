@@ -142,7 +142,13 @@ Objects can also be marked as unidentified by clicking the question mark icon.
 
 If an item is unidentified, players won't be able to see the item's configuration, and they also won't be able to see the description field for the item. Instead, they'll be presented with the contents of the "unidentified description" tab. Unfortunately, you'll still have to manually change the item's name for the time being. We're working on providing a way to provide a fake name for the item as well.
 
-## Properties
+## GM Notes
+
+In addition to providing a special description for unidentified objects, there's also a tab for writing secret GM notes, which are completely inaccessible to players. This is a great place to write information on curses or to write in any lore you want to keep handy but away from your players.
+
+This tab is provided for all items, but it's probably most useful for objects.
+
+## Item Properties
 
 The properties tab contains the majority of the configuration for an object or other Item type. For objects, it contains things like the object's type, its weight, cost, whether it requires attunement, and so on. This is also the place to note any special material properties the object has.
 
@@ -151,9 +157,3 @@ The properties tab contains the majority of the configuration for an object or o
 For features, it's where you configure the feature type:
 
 <img width="555" alt="image" src="https://user-images.githubusercontent.com/33249712/225224170-4cc44dd4-aa3d-44ed-a9f9-b00bacfe7cd7.png">
-
-## GM Notes
-
-In addition to providing a special description for unidentified objects, there's also a tab for writing secret GM notes, which are completely inaccessible to players. This is a great place to write information on curses or to write in any lore you want to keep handy but away from your players.
-
-This tab is provided for all items, but it's probably most useful for objects.
