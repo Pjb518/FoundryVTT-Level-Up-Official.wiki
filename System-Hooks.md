@@ -24,6 +24,24 @@ Fired after healing has been applied to an actor.
 
 <br />
 
+### `a5e.inspirationGained`
+Fired after inspiration has been gained.
+| Name             | Type    | Description                              |
+|---               |---      |--                                        |
+| actor            | Actor5e | Actor that gained inspiration.           |
+
+
+<br />
+
+### `a5e.inspirationUsed`
+Fired after inspiration has been used.
+| Name             | Type    | Description                              |
+|---               |---      |--                                        |
+| actor            | Actor5e | Actor that used inspiration.             |
+
+
+<br />
+
 ### `a5e.rollAbilityCheck`
 Fired after an ability check has been rolled.
 | Name              | Type    | Description                                           |
@@ -75,3 +93,18 @@ Fired after a saving throw has been rolled.
 | roll              | D20Roll | The resulting roll of the saving throw.               |
 | data.abilityKey   | String  | The id of the ability that was rolled.                |
 | data.rollFormuala | String  | The roll formula that was used to construct the roll. |
+
+
+<br />
+
+### `a5e.rollSkillCheck`
+Fired after a skill check has been rolled.
+| Name              | Type    | Description                                           |
+|---                |---      |--                                                     |
+| actor             | Actor5e | Actor that rolled the check.                          |
+| data              | Object  | Contains skill check data.                            |
+| roll              | D20Roll | The resulting roll of the ability check.              |
+| data.abilityKey   | String  | The id of the ability that was selected.              |
+| data.skillKey     | String  | The id of the skill that was selected.                |
+| data.rollFormuala | String  | The roll formula that was used to construct the roll. |
+
