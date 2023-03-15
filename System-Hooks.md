@@ -26,13 +26,26 @@ Fired after healing has been applied to an actor.
 
 ### `a5e.rollAbilityCheck`
 Fired after an ability check has been rolled.
-| Name             | Type    | Description                                           |
-|---               |---      |--                                                     |
-| actor            | Actor5e | Actor that rolled the check.                          |
-| data             | Object  | Contains ability data.                                |
-| roll             | D20Roll | The resulting roll of the ability Check.              |
-| data.abilityKey  | String  | The id of the ability that was rolled.                |
-| data.rollFormual | String  | The roll formula that was used to construct the roll. |
+| Name              | Type    | Description                                           |
+|---                |---      |--                                                     |
+| actor             | Actor5e | Actor that rolled the check.                          |
+| data              | Object  | Contains ability data.                                |
+| roll              | D20Roll | The resulting roll of the ability check.              |
+| data.abilityKey   | String  | The id of the ability that was rolled.                |
+| data.rollFormuala | String  | The roll formula that was used to construct the roll. |
+
+
+<br />
+
+### `a5e.rollDeathSavingThrow`
+Fired after a death saving throw has been rolled.
+| Name              | Type    | Description                                           |
+|---                |---      |--                                                     |
+| actor             | Actor5e | Actor that rolled the save.                           |
+| data              | Object  | Contains saving throw data.                           |
+| roll              | D20Roll | The resulting roll of the death saving throw.         |
+| data.abilityKey   | String  | The id of the ability that was rolled.                |
+| data.rollFormuala | String  | The roll formula that was used to construct the roll. |
 
 
 <br />
@@ -49,3 +62,16 @@ Fired after a hit dice is rolled.
 | data.newHp       | Number  | The new current hp after healing from the hitDie.     |
 | data.roll        | D20Roll | The resulting roll of the hit Die.                    |
 | data.quantity    | Number  | The number of hitDie rolled.                          |
+
+
+<br />
+
+### `a5e.rollSavingThrow`
+Fired after a saving throw has been rolled.
+| Name              | Type    | Description                                           |
+|---                |---      |--                                                     |
+| actor             | Actor5e | Actor that rolled the save.                           |
+| data              | Object  | Contains saving throw data.                           |
+| roll              | D20Roll | The resulting roll of the saving throw.               |
+| data.abilityKey   | String  | The id of the ability that was rolled.                |
+| data.rollFormuala | String  | The roll formula that was used to construct the roll. |
