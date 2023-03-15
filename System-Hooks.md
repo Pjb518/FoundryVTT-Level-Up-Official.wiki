@@ -34,3 +34,18 @@ Fired after an ability check has been rolled.
 | data.abilityKey  | String  | The id of the ability that was rolled.                |
 | data.rollFormual | String  | The roll formula that was used to construct the roll. |
 
+
+<br />
+
+### `a5e.rollHitDice`
+Fired after a hit dice is rolled.
+| Name             | Type    | Description                                           |
+|---               |---      |--                                                     |
+| actor            | Actor5e | Actor that rolled the hit die.                        |
+| data             | Object  | Contains hit die data.                                |
+| data.dieSize     | String  | The dice size that was rolled.                        |
+| data.dieCount    | Number  | The remaining number of dieSize dice remaining.       |
+| data.formula     | String  | The roll formula used to construct the roll.          |
+| data.newHp       | Number  | The new current hp after healing from the hitDie.     |
+| data.roll        | D20Roll | The resulting roll of the hit Die.                    |
+| data.quantity    | Number  | The number of hitDie rolled.                          |
