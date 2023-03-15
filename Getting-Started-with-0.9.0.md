@@ -119,3 +119,31 @@ The final two features provide the ability to hide certain portions of the sheet
 By default, all sheets tabs are visible.
 
 <img width="524" alt="image" src="https://user-images.githubusercontent.com/33249712/225218702-33801282-cc5f-4006-814d-f224f64697fa.png">
+
+## Item Sheets
+
+This section will cover the new item sheets. There are quite a few different item types in the `a5e` system, and some of these are new, like the `Background`, `Culture`, and `Destiny` types. Item types for heritages and classes are coming soon!
+
+### Objects
+
+Objects are physical objects that go into an actor's inventory. Cold weather gear, for example:
+
+<img width="555" alt="image" src="https://user-images.githubusercontent.com/33249712/225220622-ea10ee26-b627-4c4b-a312-cd31f7a99f65.png">
+
+#### Broken and Unidentified
+
+Objects have a few special pieces of configuration, because they can be broken, and their true nature can be hidden from players. Objects can be marked as broken by clicking the little broken heart icon (we wanted a broken glass icon, but premium icons are expensive).
+
+<img width="376" alt="image" src="https://user-images.githubusercontent.com/33249712/225220871-fffdc805-ca52-47d0-bc27-ed541ad5549d.png">
+
+Objects can also be marked as unidentified by clicking the question mark icon.
+
+<img width="365" alt="image" src="https://user-images.githubusercontent.com/33249712/225221018-30460ac4-f14a-44d2-8de6-a62f2985bf7f.png">
+
+If an item is unidentified, players won't be able to see the item's configuration, and they also won't be able to see the description field for the item. Instead, they'll be presented with the contents of the "unidentified description" tab. Unfortunately, you'll still have to manually change the item's name for the time being. We're working on providing a way to provide a fake name for the item as well.
+
+#### GM Notes
+
+In addition to providing a special description for unidentified items, there's also a tab for writing secret GM notes, which are completely inaccessible to players. This is a great place to write information on curses or to write in any lore you want to keep handy but away from your players.
+
+This tab is provided for all items, but it's probably most useful for objects.
