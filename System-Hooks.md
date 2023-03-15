@@ -144,3 +144,15 @@ Fired after an item has been rolled.
 
 
 <br />
+
+### `a5e.itemActivate` - No Actions Version
+Fired after an item has been rolled.
+| Name               | Type     | Description                                           |
+|---                 |---       |--                                                     |
+| item               | Item5e   | Item that got activated/rolled.                       |
+| data               | Object   | Contains item roll data.                              |
+| data.action        | Action5e | The action object of the action that was rolled.      |
+
+
+
+<br />
