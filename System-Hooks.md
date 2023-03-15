@@ -122,3 +122,25 @@ Fired after a skill check has been rolled.
 | data.skillKey     | String  | The id of the skill that was selected.                |
 | data.rollFormuala | String  | The roll formula that was used to construct the roll. |
 
+<br />
+
+***
+
+## Items
+
+### `a5e.itemActivate` - Action Version
+Fired after an item has been rolled.
+| Name               | Type     | Description                                           |
+|---                 |---       |--                                                     |
+| item               | Item5e   | Item that got activated/rolled.                       |
+| data               | Object   | Contains item roll data.                              |
+| data.actionId      | String   | The id of the action that was rolled.                 |
+| data.action        | Action5e | The action object of the action that was rolled.      |
+| data.dialog        | Object   | Data that was selected when the item was rolled.      |
+| data.options       | Object   | The options passed to the activateItem method.        |
+| data.rolls         | Object   | Contains prepared rolls from rollTypes.               |
+| data.validTemplate | Boolean  | If the item has a valid template or not.              |
+
+
+
+<br />
