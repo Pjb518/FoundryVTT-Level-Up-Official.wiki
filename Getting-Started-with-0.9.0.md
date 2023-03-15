@@ -157,3 +157,53 @@ The properties tab contains the majority of the configuration for an object or o
 For features, it's where you configure the feature type:
 
 <img width="555" alt="image" src="https://user-images.githubusercontent.com/33249712/225224170-4cc44dd4-aa3d-44ed-a9f9-b00bacfe7cd7.png">
+
+## Actions
+
+Actions are a brand new feature to `0.9.0` and represent different ways to activate a given Item. Each action can have unique configuration, and the action config panel is where you'll define the meat of the mechanical config for your Items.
+
+Below you'll find a Fireball example, which has just one action: cast spell.
+
+<img width="1139" alt="image" src="https://user-images.githubusercontent.com/33249712/225225464-4858749e-78fa-4220-a291-52a2b64a17ee.png">
+
+### Description
+
+Actions have their own description section, and you can choose whether to display the original item description, the action description, or both when using a particular action. You can also choose to output no description at all. It's completely up to you.
+
+### Activation
+
+The activation tab contains configuration for the activation cost / casting time of the action, as well as information about its duration.
+
+<img width="554" alt="image" src="https://user-images.githubusercontent.com/33249712/225226021-0512a02f-ad4d-466c-be12-d7a0495b459e.png">
+
+### Targeting
+
+The targeting tab contains configuration for the range (or ranges), area of effect, and targets of the action. Note that you can choose to place multiple templates when an action is used by setting a template quantity.
+
+<img width="556" alt="image" src="https://user-images.githubusercontent.com/33249712/225226983-3deac71d-fa1b-4ebe-bae1-f0359d8eefc5.png">
+
+### Rolls
+
+The rolls tab is where you define all of the rolls to be made as part of the action. You can add as many rolls as you like here, but only one attack roll can be configured.
+
+You can add new rolls by pressing the "+" icon at the bottom of the window.
+
+<img width="555" alt="image" src="https://user-images.githubusercontent.com/33249712/225227337-281fe732-8b69-449b-bf18-011f00560bcc.png">
+
+Different roll types have different pieces of configuration, but this is generally pretty straightforward. For damage rolls, you can set a damage formula, a damage type, whether this damage should be doubled on a critical hit, and whether to automatically select this damage source in the roll dialog. All rolls can be turned on or off at roll time when activating the action.
+
+<img width="539" alt="image" src="https://user-images.githubusercontent.com/33249712/225227747-7bbb7b56-b836-4013-a4b2-2754dd1a3781.png">
+
+You can also provide a label for your damage rolls to make them easier to tell apart in the roll dialog.
+
+### Prompts
+
+Each prompt creates a button in the chat card that prompts others to make some kind of roll. This might be a saving throw, some kind of check, or just an arbitrary dice formula. The latter might be used for something like Mirror Image or Bless, for example.
+
+You can set as many prompts as you like for a given action, and you can create new prompts using the "+" icon at the bottom of the tab.
+
+Each prompt type has its own configuration. The configuration for a saving throw looks like this:
+
+<img width="555" alt="image" src="https://user-images.githubusercontent.com/33249712/225228457-109a8b0f-4d26-4034-805d-d3d0c4034554.png">
+
+Just like with rolls, prompts can be turned on and off at roll time, but you can choose which prompts are selected by default using the checkbox at the bottom of each prompt configuration box.
