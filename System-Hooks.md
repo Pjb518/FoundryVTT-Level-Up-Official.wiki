@@ -145,8 +145,8 @@ Fired after an item has been rolled.
 
 <br />
 
-### `a5e.itemActivate` - No Actions Version
-Fired after an item has been rolled.
+### `a5e.itemActivate` - No Data Version
+Fired after an item has been rolled. Action is only available if the action didn't have any useful data other than the description.
 | Name               | Type     | Description                                           |
 |---                 |---       |--                                                     |
 | item               | Item5e   | Item that got activated/rolled.                       |
