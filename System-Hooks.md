@@ -42,6 +42,20 @@ Fired after inspiration has been used.
 
 <br />
 
+### `a5e.restCompleted`
+Fired after a rest had been completed.
+| Name                         | Type    | Description                                           |
+|---                           |---      |--                                                     |
+| actor                        | Actor5e | Actor that rested.                                    |
+| data                         | Object  | Contains rest data.                                   |
+| data.consumeSupply           | Boolean | If actor supply count was decreased or not.           |
+| data.haven                   | Boolean | If the rest was in a haven or not.                    |
+| data.restType                | String  | The type of rest completed. `Long` / `Short`          |
+| data.restoreStrifeAndFatigue | Boolean | If strife and fatigue were restored or not.           |
+
+
+<br />
+
 ### `a5e.rollAbilityCheck`
 Fired after an ability check has been rolled.
 | Name              | Type    | Description                                           |
