@@ -1,3 +1,5 @@
+> This is a WIP document, and some details may differ from the current `0.9.0` due to last minute changes in the testing releases.
+
 `0.9.0` is a major update to the system which has been rewritten from the ground up. Along the way, we've added a bunch of new features, and some things are now a little different to how they were before. This page should help to familiarise you with the new system version.
 
 # Character Sheets
