@@ -1,3 +1,5 @@
+# Modules
+
 In addition to the wealth of system agnostic modules available on Foundry, several modules have already been made specifically for Level Up. You can find a list of these packages below.
 
 If you've developed a module for the Level Up system and would like it listed here, feel free to get in touch. You can find several ways to contact me in the `system.json`, or you can open a ticket if you'd prefer.
@@ -92,6 +94,10 @@ If you've developed a module for the Level Up system and would like it listed he
 
 - [Advanced Artificers](https://www.drivethrurpg.com/en/product/459022/advanced-artificers?affiliate_id=1388381)
 - [Wielder](https://www.drivethrurpg.com/en/product/518648/wielder-class-a5e-pdf-and-foundry-vtt?affiliate_id=1388381)
+
+### Nix Alba Designs
+
+- [Dastardly Desert Deeds](https://www.drivethrurpg.com/en/product/533567/dastardly-desert-deeds?affiliate_id=1388381)
 
 ### Owl(some) Games
 
