@@ -139,6 +139,7 @@ If you've developed a module for the Level Up system and would like it listed he
 - [Single-Class Synergy, Volume 1: The Core Four](https://www.drivethrurpg.com/en/product/521124/single-class-synergy-volume-1-the-core-four-a5e?affiliate_id=1388381)
 - [Single-Class Synergy, Volume 2: Singular Specialists](https://www.drivethrurpg.com/en/product/526798/single-class-synergy-volume-2-singular-specialists-a5e?affiliate_id=1388381)
 - [Single-Class Synergy, Volume 3: Higher Callings](https://www.drivethrurpg.com/en/product/530315/single-class-synergy-volume-3-higher-callings-a5e?affiliate_id=1388381)
+- [Single-Class Synergy, Volume 4: Arcane Power](https://www.drivethrurpg.com/en/product/535130/single-class-synergy-volume-4-arcane-power-a5e?affiliate_id=1388381)
 
 #### Thematic Toolkit
 
