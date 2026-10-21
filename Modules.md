@@ -108,6 +108,7 @@ If you've developed a module for the Level Up system and would like it listed he
 
 - [Bloody Heretics](https://www.drivethrurpg.com/en/product/498763/bloody-heretics?affiliate_id=1388381)
 - [Hearth & Home](https://www.drivethrurpg.com/en/product/488835/Hearth--Home-Cozy-Cottage-Origins?affiliate_id=1388381)
+- [Our Fearless Leader](https://www.drivethrurpg.com/en/product/548224/our-fearless-leader-the-marshal-reimagined-a5e?affiliate_id=1388381)
 - [Out of the Wilds](https://www.drivethrurpg.com/en/product/528982/out-of-the-wilds-a5e?affiliate_id=1388381)
 - [Paradigms of Skill](https://bit.ly/3TvtZRl)
 - [Toil and Trouble](https://bit.ly/3HE10VQ)
