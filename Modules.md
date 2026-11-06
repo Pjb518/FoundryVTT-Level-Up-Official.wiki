@@ -178,6 +178,7 @@ If you've developed a module for the Level Up system and would like it listed he
 
 ### Steampunkette
 
+- [Martial Artistry](https://www.drivethrurpg.com/en/product/526346/martial-artistry-a-compendium-of-combat-for-a5e-and-5e-compatible-games?affiliate_id=1388381)
 - [Paranormal Power](https://bit.ly/49bS1XH)
 
 ### Variant Codex Press
