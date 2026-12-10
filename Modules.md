@@ -85,6 +85,12 @@ If you've developed a module for the Level Up system and would like it listed he
 - [Level Up: Gate Pass Gazette Issue #20](https://bit.ly/49OPl2F)
 - [Level Up: Gate Pass Gazette Issue #21](https://bit.ly/4c1jnCf)
 
+#### Web Content
+
+- [a5e.tools](https://a5e.tools/)
+- [Necromancer](https://a5esrd.com/s/a5e_srd_25_extras.pdf)
+- [Warmage](https://a5esrd.com/s/a5e_srd_25_extras.pdf)
+
 ### Kobold Press
 
 - [Deep Magic Volume 1](https://bit.ly/3TfgMvP)
@@ -141,6 +147,7 @@ If you've developed a module for the Level Up system and would like it listed he
 - [Single-Class Synergy, Volume 2: Singular Specialists](https://www.drivethrurpg.com/en/product/526798/single-class-synergy-volume-2-singular-specialists-a5e?affiliate_id=1388381)
 - [Single-Class Synergy, Volume 3: Higher Callings](https://www.drivethrurpg.com/en/product/530315/single-class-synergy-volume-3-higher-callings-a5e?affiliate_id=1388381)
 - [Single-Class Synergy, Volume 4: Arcane Power](https://www.drivethrurpg.com/en/product/535130/single-class-synergy-volume-4-arcane-power-a5e?affiliate_id=1388381)
+- [Single-Class Synergy, Volume 5: Frontline Fury](https://www.drivethrurpg.com/en/product/540292/single-class-synergy-volume-5-frontline-fury-a5e?affiliate_id=1388381)
 
 #### Thematic Toolkit
 
