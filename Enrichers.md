@@ -1,6 +1,6 @@
 The A5E system provides the following custom enrichers, documented below.
 
-## Using Enrichers
+## Using enrichers
 All enrichers share the same format.
 
 **Format:** `@Name[value|key:value|flag]{Label}`
@@ -9,31 +9,31 @@ All enrichers share the same format.
 - Any further options are separated by `|`.
 - The `{Label}` sets the text of the link and is optional. `@Ref` does not take a label.
 - To use `|`, `,`, `!`, `[` or `]` as part of a value, put a `\` in front of it.
-- An enricher that can't be read shows as **Invalid Enricher**. Hover over it to see why.
+- The system shows **Invalid Enricher** when it can't read an enricher. Hover over it to see why.
 
 ### Who uses the enricher
-Clicking a check or save applies it to the first of the following that is available:
+A click on a check or save uses the first of these that exists:
 
-1. The actor whose sheet the link is on, if you own it (checks, death saves and concentration saves only).
+1. The actor whose sheet the link is on, if you own it. This applies to checks, death saves and concentration saves.
 2. Your selected tokens.
 3. Your assigned character.
 
-Conditions use your selected tokens, then your assigned character. Damage and emanation areas use the actor that owns the text first.
+Conditions use your selected tokens, then your assigned character. Damage and emanation areas first use the actor that owns the text.
 
-### Held Keys
-The following keys can be held while clicking a check or save.
+### Held keys
+Hold these keys while you click a check or save.
 
 | Key        | Description            |
 |---         |---                     |
 | Shift      | Roll with advantage.   |
 | Ctrl / Cmd | Roll with disadvantage.|
-| Alt        | Skip the roll dialog. This is reversed by the system setting that reverses the Alt key. |
+| Alt        | Skip the roll dialog. A system setting can reverse this. |
 
 ### Sharing to chat
 The GM and the owners of a document have a chat button next to each enricher, which posts that enricher to chat for others to click.
 
 ### Old format
-The old `[[/name key="value"]]` format still works for the check, save, condition and ref enrichers, so existing descriptions do not need to be changed. New enrichers only support the `@Name[...]` format.
+The check, save, condition and ref enrichers still read the old `[[/name key="value"]]` format. You don't need to change existing descriptions. The new enrichers only read the `@Name[...]` format.
 
 
 ## Area
@@ -48,7 +48,7 @@ The area enricher can be used to place an area on the scene.
 | width    | Number | The width in feet. Only for lines and walls. Lines default to 5.                      | Only for walls.           |
 | height   | Number | The height in feet. Only for cylinders and walls.                                     | No                        |
 
-An emanation is attached to a token. Other shapes are placed by you on the scene. Placing an area requires permission to create regions.
+The system attaches an emanation to a token. You place the other shapes on the scene. You need permission to create regions to place an area.
 
 ### Examples
 - 30 foot cone: `@Area[cone|size:30]`
@@ -73,21 +73,21 @@ The browser enricher opens the Compendium Browser with filters already set.
 **Filters:** `asi`, `class`, `classes`, `components`, `creatureSize`, `creatureTypes`, `experienceType`, `featClasses`, `featType`, `featureType`, `followerType`, `interactionType`, `maneuverDegrees`, `maneuverTraditions`, `miscellaneous`, `objectType`, `primarySpellSchools`, `rarity`, `secondarySpellSchools`, `size`, `source`, `spellLevels`, `spellLists`, `synergy`, `terrain`
 
 - The filters `cr`, `diceCost` and `exertion` take a range, such as `cr:1..5`.
-- By default an item matches any of the values. Add `filterMode:and` (e.g. `spellListsMode:and`) to require all of them, or `filterExcludeMode:and` for excluded values.
+- By default an item matches any of a filter's values. To require all of them, add `Mode:and` to the filter name, such as `spellListsMode:and`. For excluded values, add `ExcludeMode:and`.
 
-The easiest way to write one is to set the filters you want in the Compendium Browser and use its copy button, which copies the enricher for you.
+To write one quickly, set your filters in the Compendium Browser and click its copy button. The button copies the enricher.
 
 ### Examples
 - Open the spell tab: `@Browser[spell]`
 - 1st level ritual spells: `@Browser[spell|spellLevels:1|miscellaneous:ritual]{1st-level Ritual Spells}`
 - Ranger knacks: `@Browser[feature|classes:ranger|featureType:knack]{Exploration Knacks}`
-- Creatures of CR 1 to 5: `@Browser[npc|cr:1..5]`
+- Creatures of challenge rating 1 to 5: `@Browser[npc|cr:1..5]`
 
 ## Check
 The check enricher can be used to prompt a user to make an ability or skill check.
 
 **Format:** `@Check[value|key:value]`
-The value is either an ability or a skill, written as its 3-letter abbreviation or full name.
+The value is an ability or a skill. Write its 3-letter abbreviation or its full name.
 
 | Arg Name        | Type             | Description                                                           | Required |
 |---              |---               |--                                                                     |---       |
@@ -143,7 +143,7 @@ The condition enricher provides a handy link to a status condition. Hover over i
 - With a label: `@Condition[prone]{knocked over}`
 
 ## Damage
-The damage enricher rolls damage or healing. The result is posted to chat with buttons to apply it.
+The damage enricher rolls damage or healing. It posts the result to chat with buttons to apply it.
 
 **Format:** `@Damage[formula[type]]`
 
@@ -181,7 +181,7 @@ The property starts with either `item` or `actor`.
 The save enricher can be used to prompt a user to make a saving throw.
 
 **Format:** `@Save[value|key:value]`
-The value is an ability (3-letter abbreviation or full name), `death` or `concentration`.
+The value is `death`, `concentration` or an ability. Write an ability as its 3-letter abbreviation or its full name.
 
 | Arg Name        | Type            | Description                                                           | Required |
 |---              |---              |--                                                                     |---       |
@@ -194,7 +194,7 @@ The value is an ability (3-letter abbreviation or full name), `death` or `concen
 | skipRollDialog  | Flag            | Skip the roll dialog.                                                 | No       |
 | visibilityMode  | String          | Sets the visibility mode of the resulting chat card.                  | No       |
 
-Ability saves are made by your selected tokens or assigned character, not by the actor whose sheet the link is on.
+Your selected tokens or assigned character make ability saves. The actor whose sheet the link is on does not.
 
 ### Examples
 - Roll strength save: `@Save[str]`
